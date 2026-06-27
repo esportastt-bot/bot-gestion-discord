@@ -1,0 +1,85 @@
+{
+  "persistent_message_id": 1482039525856247809,
+  "sessions": {
+    "1499091600742023332": {
+      "title": "» ASTT - 1 - 06/05/2026 à 18:00 ou 18:40",
+      "equipe": "ASTT",
+      "arena": "1",
+      "date": "06/05/2026",
+      "times": [
+        "18:00",
+        "18:40"
+      ],
+      "level": "Intermédiaire",
+      "google_event_id": "4md222tclaacm6krfm1s7rv5g4"
+    },
+    "1519440347158282273": {
+      "title": "» ASTT - 1 - 01/07/2026 à 18:00 ou 18:40",
+      "equipe": "ASTT",
+      "arena": "1",
+      "date": "01/07/2026",
+      "times": [
+        "18:00",
+        "18:40"
+      ],
+      "level": "Intermédiaire",
+      "google_event_id": "9ricor1p8fmbv8av7kfcc5hh9g"
+    }
+  },
+  "proposals": {
+    "ext_1773417910": {
+      "organisation": "ASTOA",
+      "equipe_cible": "ASTT",
+      "date": "14/03/2026",
+      "heure": "18:00",
+      "note": "",
+      "google_event_id": "0q6jp0gpcs9j442agf3g8a1i2k",
+      "proposant_id": "1469615473258926325",
+      "statut": "confirmé",
+      "traité_par": "Shadow"
+    },
+    "ext_1773508224": {
+      "organisation": "Blabla",
+      "equipe_cible": "ASTT",
+      "date": "16/03/2026",
+      "heure": "18:00",
+      "note": "Ça va chiez",
+      "google_event_id": "e1oif400b5rsrjf2akf03r9g8o",
+      "proposant_id": "1218559777442107522",
+      "statut": "confirmé",
+      "traité_par": "Shadow"
+    },
+    "ext_1774625887": {
+      "organisation": "Lmk",
+      "equipe_cible": "Supa",
+      "date": "28/03/2026",
+      "heure": "20:00",
+      "times": [
+        "20:00"
+      ],
+      "note": "",
+      "google_event_id": "lh50ri1nt17lhi6f8p927v6usg",
+      "proposant_id": "1469615473258926325",
+      "forum_thread_id": "1487113502240805076",
+      "statut": "confirmé",
+      "traité_par": "Shadow"
+    },
+    "ext_1774633185": {
+      "organisation": "Lkm",
+      "equipe_cible": "ASTT",
+      "date": "27/04/2026",
+      "heure": "20:00",
+      "times": [
+        "20:00"
+      ],
+      "note": "",
+      "google_event_id": "ff0phu056lefa5j3ks0o14gprc",
+      "proposant_id": "1469615473258926325",
+      "forum_thread_id": "1487144111839641781",
+      "statut": "confirmé",
+      "traité_par": "Shadow"
+    }
+  },
+  "interface_version": "v4",
+  "external_message_id": 1482042786596388894
+}
